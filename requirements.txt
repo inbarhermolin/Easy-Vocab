@@ -1,0 +1,6 @@
+streamlit
+gspread
+pandas
+google-generativeai
+google-api-core
+streamlit-autorefresh
