@@ -1,0 +1,1 @@
+"""EasyVocab Student Portal package."""
